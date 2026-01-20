@@ -1,0 +1,21 @@
+2026-01-14 11:03:38.128  INFO 9688 --- [restartedMain] com.my.todo.TodoApplication              : Starting TodoApplication using Java 21.0.8 with PID 9688 (C:\Users\TJ\Desktop\Project\todolist-workspace\todo\build\classes\java\main started by TJ in C:\Users\TJ\Desktop\Project\todolist-workspace\todo)
+2026-01-14 11:03:38.130  INFO 9688 --- [restartedMain] com.my.todo.TodoApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-01-14 11:03:38.193  INFO 9688 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-14 11:03:38.194  INFO 9688 --- [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-14 11:03:40.601  INFO 9688 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-01-14 11:03:40.619  INFO 9688 --- [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-14 11:03:40.620  INFO 9688 --- [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.17]
+2026-01-14 11:03:40.693  INFO 9688 --- [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-14 11:03:40.693  INFO 9688 --- [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2499 ms
+2026-01-14 11:03:41.699  INFO 9688 --- [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-01-14 11:03:41.750  INFO 9688 --- [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-01-14 11:03:41.760  INFO 9688 --- [restartedMain] com.my.todo.TodoApplication              : Started TodoApplication in 4.743 seconds (process running for 6.172)
+2026-01-14 11:03:58.290  INFO 9688 --- [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-14 11:03:58.291  INFO 9688 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-14 11:03:58.292  INFO 9688 --- [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-01-14 11:03:58.450  INFO 9688 --- [http-nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : MyHikariCP - Starting...
+2026-01-14 11:03:59.112  INFO 9688 --- [http-nio-8080-exec-1] com.zaxxer.hikari.pool.HikariPool        : MyHikariCP - Added connection org.postgresql.jdbc.PgConnection@545d6ad2
+2026-01-14 11:03:59.114  INFO 9688 --- [http-nio-8080-exec-1] com.zaxxer.hikari.HikariDataSource       : MyHikariCP - Start completed.
+2026-01-14 14:15:38.871  WARN 9688 --- [MyHikariCP housekeeper] com.zaxxer.hikari.pool.HikariPool        : MyHikariCP - Thread starvation or clock leap detected (housekeeper delta=24m7s299ms141µs900ns).
+2026-01-14 14:24:00.376  INFO 9688 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : MyHikariCP - Shutdown initiated...
+2026-01-14 14:24:00.399  INFO 9688 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : MyHikariCP - Shutdown completed.

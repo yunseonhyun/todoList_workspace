@@ -1,0 +1,32 @@
+
+# jdbc:postgresql://aws-1-ap-northeast-2.pooler.supabase.com:6543/postgres?sslmode=require&prepareThreshold=0
+# user=postgres.tqjkqywddzvdponquwpp&password=[YOUR-PASSWORD]
+
+# Database Configuration
+spring:
+  datasource:
+    url:  jdbc:postgresql://aws-1-ap-northeast-2.pooler.supabase.com:6543/postgres?sslmode=require&prepareThreshold=0
+    username:  postgres.tqjkqywddzvdponquwpp
+    password:  "@@HH0024hyun3394"
+    driver-class-name:  org.postgresql.Driver
+    hikari:
+      connection-timeout:  30000
+      maximum-pool-size:  5
+      idle-timeout:  600000
+      pool-name:  MyHikariCP
+      auto-commit:  false
+  jpa:
+    hibernate.ddl-auto:  update
+
+# DBconfig -> properties로 가능하고, 추가 커스텀 클래스 필요하기 때문에 사용 안함
+
+mybatis:
+  mapper-locations: classpath:/mapper/**/*.xml
+  type-aliases-package: com.my.todo
+  config-location: classpath:/mybatis-config.xml
+
+log:
+  config:
+    path:  ./logs/
+    fileName:  application
+
